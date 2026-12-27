@@ -1,0 +1,8 @@
+<roblox version="4">
+<Item class="Attachment"><Properties><string name="Name">Wake</string></Properties>
+<Item class="ParticleEmitter"><Properties>
+<string name="Name">Foam</string><bool name="Enabled">true</bool>
+<float name="Rate">48</float><NumberRange name="Lifetime">0.5 1.5 </NumberRange>
+</Properties></Item>
+</Item>
+</roblox>
